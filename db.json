@@ -1,0 +1,75 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin Biblioteca",
+      "email": "admin@biblioteca.com",
+      "password": "admin123",
+      "role": "bibliotecario"
+    },
+    {
+      "id": "2",
+      "name": "Usuario Visitante",
+      "email": "visitante@ejemplo.com",
+      "password": "visitante123",
+      "role": "visitante"
+    }
+  ],
+  "books": [
+    {
+      "id": "1",
+      "title": "Cien años de soledad",
+      "author": "Gabriel García Márquez",
+      "isbn": "978-0307474728",
+      "category": "Ficción",
+      "available": true,
+      "stock": 2,
+      "description": "Una obra maestra de la literatura latinoamericana",
+      "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=400"
+    },
+    {
+      "id": "2",
+      "title": "1984",
+      "author": "George Orwell",
+      "isbn": "978-0451524935",
+      "category": "Distopía",
+      "available": true,
+      "stock": 5,
+      "description": "Una visión oscura del futuro totalitario",
+      "image": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=400"
+    },
+    {
+      "id": "3",
+      "title": "El principito",
+      "author": "Antoine de Saint-Exupéry",
+      "isbn": "978-0156012195",
+      "category": "Infantil",
+      "available": true,
+      "stock": 1,
+      "description": "Un cuento filosófico y poético",
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400"
+    },
+    {
+      "id": "f72d",
+      "title": "1984",
+      "author": "George Orwell",
+      "isbn": "1234",
+      "category": "Distopía",
+      "description": "1984 es una novela distópica de George Orwell que describe un futuro totalitario en Oceanía, dominado por el Gran Hermano y el Partido, donde la vigilancia es constante, la historia se manipula, y el pensamiento independiente es perseguido a través de la Policía del Pensamiento y la neolengua, siguiendo la rebelión fallida de Winston Smith contra este control opresivo, que culmina en su completa sumisión y amor por el régimen tras la tortura.",
+      "stock": 4,
+      "available": true,
+      "image": "https://imagessl4.casadellibro.com/a/l/s7/54/9788446052654.webp"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "d7d1",
+      "bookId": "1",
+      "userId": "2",
+      "userName": "Usuario Visitante",
+      "bookTitle": "Cien años de soledad",
+      "date": "2026-01-20",
+      "status": "activa"
+    }
+  ]
+}
